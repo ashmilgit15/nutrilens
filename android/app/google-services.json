@@ -1,0 +1,84 @@
+{
+    "project_info": {
+        "project_number": "20566131612",
+        "project_id": "ashmils-food-app-auth-12345",
+        "storage_bucket": "ashmils-food-app-auth-12345.firebasestorage.app"
+    },
+    "client": [
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:20566131612:android:f4f6d98150f54d7fe73e59",
+                "android_client_info": {
+                    "package_name": "com.example.zerowaste_chef"
+                }
+            },
+            "oauth_client": [
+                {
+                    "client_id": "20566131612-2p66397mi57ghj755du13cpdssabjrj8.apps.googleusercontent.com",
+                    "client_type": 1,
+                    "android_info": {
+                        "package_name": "com.example.zerowaste_chef",
+                        "certificate_hash": "bb616eccbe1132e1bd4e25ac4bcae8db444b01fa"
+                    }
+                },
+                {
+                    "client_id": "20566131612-5kff06haqtb3s43a7fkjni7vipu5718k.apps.googleusercontent.com",
+                    "client_type": 3
+                }
+            ],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyCl01sQTMEmmLoPuBwPcGIVQ8OiX7mNqyI"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": [
+                        {
+                            "client_id": "20566131612-5kff06haqtb3s43a7fkjni7vipu5718k.apps.googleusercontent.com",
+                            "client_type": 3
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:20566131612:android:187a77fab2e6d7ede73e59",
+                "android_client_info": {
+                    "package_name": "com.nutrilens.ai"
+                }
+            },
+            "oauth_client": [
+                {
+                    "client_id": "20566131612-jvk906aqqu2f8jr8qb906jvos6rthudi.apps.googleusercontent.com",
+                    "client_type": 1,
+                    "android_info": {
+                        "package_name": "com.nutrilens.ai",
+                        "certificate_hash": "bb616eccbe1132e1bd4e25ac4bcae8db444b01fa"
+                    }
+                },
+                {
+                    "client_id": "20566131612-5kff06haqtb3s43a7fkjni7vipu5718k.apps.googleusercontent.com",
+                    "client_type": 3
+                }
+            ],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyCl01sQTMEmmLoPuBwPcGIVQ8OiX7mNqyI"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": [
+                        {
+                            "client_id": "20566131612-5kff06haqtb3s43a7fkjni7vipu5718k.apps.googleusercontent.com",
+                            "client_type": 3
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "configuration_version": "1"
+}
